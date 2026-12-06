@@ -1,0 +1,132 @@
+{%load static%}
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sport Motos — encontre sua próxima moto com atendimento acessível e condições transparentes.">
+  <title>Sport Motos@ | Sua próxima aventura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../static/loja/css/estilo.css">
+</head>
+<body>
+  <input class="access-toggle" type="checkbox" id="font-plus-toggle" aria-label="Aumentar tamanho do texto">
+  <input class="access-toggle" type="checkbox" id="font-minus-toggle" aria-label="Diminuir tamanho do texto">
+  <input class="access-toggle" type="checkbox" id="contrast-toggle-input" aria-label="Ativar alto contraste">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Sport Motos, página inicial"><span class="brand-symbol" aria-hidden="true">➤</span><span><b>SPORT</b> <strong>MOTOS@</strong></span></a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">☰</button>
+    <nav class="nav" id="main-nav" aria-label="Navegação principal">
+      <a class="active" href="#inicio">Início</a><a href="#motos">Motos</a><a href="#sobre">Sobre Nós</a><a href="#financiamento">Financiamento</a><a href="#contato">Contato</a>
+    </nav>
+    <div class="access-tools" aria-label="Opções de acessibilidade">
+      <span class="access-label">Acessibilidade</span>
+      <label class="access-btn" for="font-plus-toggle" aria-label="Aumentar tamanho do texto">A+</label>
+      <label class="access-btn" for="font-minus-toggle" aria-label="Diminuir tamanho do texto">A−</label>
+      <label class="access-btn" for="contrast-toggle-input" aria-label="Ativar ou desativar alto contraste">◐</label>
+    </div>
+    <a class="contact-btn" href="https://wa.me/5500000000000" target="_blank" rel="noreferrer">☏ <span>Fale Conosco</span></a>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">ACELERE SEUS PLANOS</p>
+        <h1 id="hero-title">SPORT <span>MOTOS@</span></h1>
+        <h2>Sua próxima aventura<br><em>começa aqui!</em></h2>
+        <p class="hero-description">Qualidade, confiança e as melhores condições para você pilotar mais longe.</p>
+        <a class="primary-btn" href="#motos">Confira nosso estoque <b aria-hidden="true">→</b></a>
+      </div>
+      <div class="hero-bike" role="img" aria-label="Motocicleta esportiva em destaque"></div>
+      <div class="slider-dots" aria-label="Slide 1 de 4"><button type="button" class="current" aria-label="Mostrar slide 1"></button><button type="button" aria-label="Mostrar slide 2"></button><button type="button" aria-label="Mostrar slide 3"></button><button type="button" aria-label="Mostrar slide 4"></button></div>
+    </section>
+
+    <section class="categories" aria-label="Categorias de motos">
+      <a href="#motos" data-category="Esportiva"><span aria-hidden="true">🏍</span>Esportivas</a>
+      <a href="#motos" data-category="Street"><span aria-hidden="true">🏍</span>Street</a>
+      <a href="#motos" data-category="Trail"><span aria-hidden="true">🏍</span>Trail</a>
+      <a href="#motos" data-category="Custom"><span aria-hidden="true">🏍</span>Custom</a>
+      <a href="#motos" data-category="Scooter"><span aria-hidden="true">🛵</span>Scooter</a>
+      <a href="#motos" data-category="Off Road"><span aria-hidden="true">🏍</span>Off Road</a>
+    </section>
+
+    <section class="inventory section-wrap" id="motos" aria-labelledby="inventory-title">
+      <div class="section-heading"><h2 id="inventory-title">Motos em <span>Destaque</span></h2><a href="#contato">Ver todas as motos <b aria-hidden="true">→</b></a></div>
+      <div class="filters" role="group" aria-label="Filtrar motos por categoria">
+        <button class="filter active" data-filter="Todas" aria-pressed="true">Todas</button>
+        <button class="filter" data-filter="Street" aria-pressed="false">Street</button>
+        <button class="filter" data-filter="Esportiva" aria-pressed="false">Esportivas</button>
+      </div>
+      <div class="motorcycle-grid" aria-live="polite">
+        <article class="bike-card" data-type="Street"><div class="bike-image"><img src="../../static/loja/img/moto-vermelha.jfif" alt="Motocicleta vermelha Honda CG 160 Titan"><span class="tag">Destaque</span></div><div class="bike-info"><h3>Honda CG 160 Titan</h3><p class="price">R$ 17.990,00</p><a href="produto1.html">Saiba mais <span aria-hidden="true">→</span></a></div></article>
+        <article class="bike-card" data-type="Street"><div class="bike-image"><img src="../../static/loja/img/Yamaha Fazer 250.jfif" alt="Motocicleta azul Yamaha Fazer 250"><span class="tag">Destaque</span></div><div class="bike-info"><h3>Yamaha Fazer 250</h3><p class="price">R$ 24.990,00</p><a href="#contato">Saiba mais <span aria-hidden="true">→</span></a></div></article>
+        <article class="bike-card" data-type="Street"><div class="bike-image"><img src="../../static/loja/img/Honda CB 500F.jfif" alt="Motocicleta preta Honda CB 500F"><span class="tag">Destaque</span></div><div class="bike-info"><h3>Honda CB 500F</h3><p class="price">R$ 34.990,00</p><a href="#contato">Saiba mais <span aria-hidden="true">→</span></a></div></article>
+        <article class="bike-card" data-type="Esportiva"><div class="bike-image"><img src="../../static/loja/img/Kawasaki Ninja 400.jfif" alt="Motocicleta esportiva laranja Kawasaki Ninja 400"><span class="tag">Destaque</span></div><div class="bike-info"><h3>Kawasaki Ninja 400</h3><p class="price">R$ 32.990,00</p><a href="#contato">Saiba mais <span aria-hidden="true">→</span></a></div></article>
+      </div>
+      <p class="disclaimer">* Modelos, imagens e preços são ilustrativos. Consulte disponibilidade e condições.</p>
+    </section>
+
+    <section class="about section-wrap" id="sobre"><div><p class="eyebrow">SOBRE A SPORT MOTOS@</p><h2>Paixão por motos.<br><span>Compromisso com você.<img src="../../static/loja/img/Loja de motos.jfif"></span></h2></div><p>Acreditamos que cada moto representa uma nova história. Nosso objetivo é ajudar você a encontrar a parceira ideal para o seu caminho, com atendimento próximo e condições transparentes.</p></section>
+    <section class="financing section-wrap" id="financiamento"><div><p class="eyebrow">SEU PRÓXIMO PASSO</p><h2>Pronto para sair<br><span>de moto nova?</span></h2><p>Converse com nossa equipe e conheça as opções de pagamento e financiamento.<img src="../../static/loja/img/Pronto para sair de moto nova.png"></p></div><a class="primary-btn" href="#contato">Consultar condições <b aria-hidden="true">→</b></a></section>
+  </main>
+  <footer>
+    <section class="contact section-wrap" id="contato"><p class="eyebrow">FALE COM A GENTE</p><h2>Vamos encontrar sua próxima moto?</h2><p>Envie uma mensagem. Nossa equipe terá prazer em ajudar.</p><a class="primary-btn" href="https://wa.me/5500000000000" target="_blank" rel="noreferrer">Conversar pelo WhatsApp <b aria-hidden="true">→</b></a></section>
+    <a class="brand" href="#inicio"><span><b>SPORT</b> <strong>MOTOS@</strong></span></a><p>© <span id="year"></span> Sport Motos@. Todos os direitos reservados.</p></footer>
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      const bike = document.querySelector('.hero-bike');
+      const dots = document.querySelectorAll('.slider-dots button');
+      const sliderDots = document.querySelector('.slider-dots');
+      const slides = [
+        '../../static/loja/img/moto-destaque.jfif',
+        '../../static/loja/img/moto de trilha.png',
+        '../../static/loja/img/scooter.png',
+        '../../static/loja/img/cg 160.png'
+      ];
+      let current = 0;
+      let timer;
+
+      slides.forEach((source) => {
+        const image = new Image();
+        image.src = source;
+      });
+
+      function showSlide(index) {
+        current = (index + slides.length) % slides.length;
+        bike.classList.add('slide-changing');
+
+        setTimeout(() => {
+          bike.style.backgroundImage = `url("${slides[current]}")`;
+          bike.classList.remove('slide-changing');
+        }, 220);
+
+        dots.forEach((dot, dotIndex) => {
+          dot.classList.toggle('current', dotIndex === current);
+          dot.setAttribute('aria-pressed', dotIndex === current ? 'true' : 'false');
+        });
+        sliderDots.setAttribute('aria-label', `Slide ${current + 1} de ${slides.length}`);
+      }
+
+      function startCarousel() {
+        clearInterval(timer);
+        timer = setInterval(() => showSlide(current + 1), 4000);
+      }
+
+      dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+          showSlide(index);
+          startCarousel();
+        });
+      });
+
+      showSlide(0);
+      startCarousel();
+    })();
+  </script>
+</body>
+</html>
